@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diana Gula | Student Portfolio</title>
+  <meta name="description" content="Diana Gula’s student portfolio featuring academic reports, presentations, and course certificates.">
+  <meta name="theme-color" content="#D9FBE8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Diana Gula | Student Portfolio">
+  <meta property="og:description" content="Diana Gula’s student portfolio featuring academic reports, presentations, and course certificates.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/portfolio-data.js"></script>
+  <script defer src="js/ai-reports-data.js"></script>
+  <script defer src="js/certificates-data.js"></script>
+  <script defer src="js/script.js"></script>
+  <script defer src="js/ai-reports.js"></script>
+  <script defer src="js/certificates.js"></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 12 7-12 7z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V5m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m3 17 5-4 3 3 4-5 6 7"/></symbol>
+    <symbol id="i-window" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-14-2h1"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="m8 13-2 8 6-3 6 3-2-8"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zm8 0v5h4M9 12h6m-6 4h6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M7 17 17 7m-8 0h8v8"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 4v-3a3 3 0 0 0-.8-2.2c2.7-.3 5.5-1.3 5.5-6A4.6 4.6 0 0 0 18.5 7a4.3 4.3 0 0 0-.1-3.1s-1-.3-3.3 1.2a12 12 0 0 0-6 0C6.8 3.6 5.8 4 5.8 4A4.3 4.3 0 0 0 5.7 7a4.6 4.6 0 0 0-1.2 3c0 4.7 2.8 5.7 5.5 6a3 3 0 0 0-1 2v3"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v6m0-9v.1m4 9v-6m0 2a2 2 0 0 1 4 0v4"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 21v-8h3l.5-4H14V7c0-1 .4-2 2-2h2V2h-3c-3 0-5 2-5 5v2H7v4h3v8"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark" data-monogram aria-hidden="true">DG</span><span data-brand>Diana Gula</span></a>
+      <button type="button" class="menu-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" aria-current="location">Home</a></li>
+        <li class="nav-disclosure">
+          <button class="nav-toggle" type="button" aria-controls="reports-menu" aria-expanded="false" data-section="ai-reports">
+            AI Reports <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          </button>
+          <ul id="reports-menu" class="nav-submenu" hidden>
+            <li><a href="#reports-by-chapter" aria-current="true">By Chapter</a></li>
+            <li><a href="#reports-by-slide">By Slide</a></li>
+          </ul>
+        </li>
+        <li class="nav-disclosure">
+          <button class="nav-toggle" type="button" aria-controls="certificates-menu" aria-expanded="false" data-section="certificates">
+            Certificates <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          </button>
+          <ul id="certificates-menu" class="nav-submenu" hidden>
+            <li><a href="#certificates-dict" aria-current="true">DICT Certificates</a></li>
+            <li><a href="#certificates-coursera">Coursera Certificates</a></li>
+          </ul>
+        </li>
+        <li><a class="nav-contact" href="#contact">Contact <svg class="icon" aria-hidden="true"><use href="#i-link"></use></svg></a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-layout">
+        <div class="hero-content">
+          <p class="welcome" id="hero-role">Student portfolio</p>
+          <h1 id="hero-title">Diana Gula</h1>
+          <p class="hero-intro" id="hero-intro">Explore my academic reports and presentations on computer networking.</p>
+          <div class="actions">
+            <a class="button primary" href="#ai-reports">Browse AI Reports <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="button secondary" href="#contact">Contact Me</a>
+            <a class="button secondary" id="hero-resume" download hidden>Download Résumé <svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg></a>
+          </div>
+          <div class="socials hero-socials" id="hero-socials" hidden></div>
+        </div>
+        <figure class="portrait">
+          <div class="portrait-grid" aria-hidden="true"></div>
+          <div class="portrait-orbit" aria-hidden="true"></div>
+          <div class="portrait-arch" aria-hidden="true"></div>
+          <svg class="portrait-botanical" viewBox="0 0 125 230" fill="none" stroke="currentColor" aria-hidden="true">
+            <path d="M16 228C40 181 66 115 61 51m-7 91C37 135 21 116 20 94c24 9 34 27 34 48Zm-8 30C23 174 9 162 4 142c22 3 35 14 42 30Zm13-55c24-1 43-18 46-40-25 13-39 26-46 40Zm3-32C44 79 35 65 36 48c17 6 25 20 26 37Zm-29 116c24-3 40-11 49-33-24 3-38 15-49 33Z"/>
+            <path d="M61 53c-6-7-23-6-25-15-2-8 10-11 15-8-6-13 2-25 10-21 6 3 7 13 6 19 7-7 20-5 20 3 0 9-16 16-26 22Z"/>
+          </svg>
+          <img id="profile-photo" class="profile-photo" alt="" hidden>
+          <div class="portrait-placeholder" id="portrait-placeholder">
+            <span class="portrait-icon"><svg class="icon" aria-hidden="true"><use href="#i-photo"></use></svg></span>
+            <span>Profile photo placeholder</span>
+          </div>
+        </figure>
+      </div>
+      <div class="shell hero-bottom">
+        <a href="#certificates"><span class="scroll-control"><svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg></span> Browse certificates</a>
+      </div>
+    </section>
+
+    <section id="ai-reports" class="section reports-section" aria-labelledby="reports-title" tabindex="-1">
+      <span class="section-anchor" id="reports-by-chapter" aria-hidden="true"></span>
+      <span class="section-anchor" id="reports-by-slide" aria-hidden="true"></span>
+      <div class="shell">
+        <div class="reports-header">
+          <div class="section-heading">
+            <h2 id="reports-title">AI Reports</h2>
+            <p>Computer networking reports and presentations, organized by chapter and slide.</p>
+          </div>
+          <div class="report-tabs" role="tablist" aria-label="Report categories">
+            <button class="button" id="tab-by-chapter" type="button" role="tab" aria-selected="true" aria-controls="panel-by-chapter">
+              <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg> By Chapter
+            </button>
+            <button class="button" id="tab-by-slide" type="button" role="tab" aria-selected="false" aria-controls="panel-by-slide" tabindex="-1">
+              <svg class="icon" aria-hidden="true"><use href="#i-window"></use></svg> By Slide
+            </button>
+          </div>
+        </div>
+        <div class="report-panel" id="panel-by-chapter" role="tabpanel" aria-labelledby="tab-by-chapter" tabindex="0">
+          <p class="report-status" role="status">Loading chapter reports…</p>
+          <div class="card-grid"></div>
+        </div>
+        <div class="report-panel" id="panel-by-slide" role="tabpanel" aria-labelledby="tab-by-slide" tabindex="0" hidden>
+          <p class="report-status" role="status">Loading slide presentations…</p>
+          <div class="card-grid"></div>
+        </div>
+        <noscript><p>Enable JavaScript to browse and preview reports.</p></noscript>
+      </div>
+    </section>
+
+    <section id="certificates" class="section certificate-section" aria-labelledby="certificates-title" tabindex="-1">
+      <span class="section-anchor" id="certificates-dict" aria-hidden="true"></span>
+      <span class="section-anchor" id="certificates-coursera" aria-hidden="true"></span>
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="certificates-title">Certificates &amp; Achievements</h2>
+          <p>Browse my course certificates, download the originals, and verify credentials where a link is provided.</p>
+        </div>
+        <div class="certificate-tabs" role="tablist" aria-label="Certificate categories">
+          <button class="button" id="certificate-tab-dict" type="button" role="tab" aria-selected="true" aria-controls="certificate-panel-dict">
+            <span>DICT Certificates</span> <span class="certificate-count" hidden></span>
+          </button>
+          <button class="button" id="certificate-tab-coursera" type="button" role="tab" aria-selected="false" aria-controls="certificate-panel-coursera" tabindex="-1">
+            <span>Coursera Certificates</span> <span class="certificate-count" hidden></span>
+          </button>
+        </div>
+        <div id="certificate-panel-dict" role="tabpanel" aria-labelledby="certificate-tab-dict" tabindex="0">
+          <p role="status" class="certificate-status">Loading certificates…</p>
+          <div class="card-grid certificate-grid"></div>
+        </div>
+        <div id="certificate-panel-coursera" role="tabpanel" aria-labelledby="certificate-tab-coursera" tabindex="0" hidden>
+          <p role="status" class="certificate-status">Loading certificates…</p>
+          <div class="card-grid certificate-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="section resume-section" aria-labelledby="resume-title">
+      <div class="shell resume-panel">
+        <div class="section-heading">
+          <p class="eyebrow">Résumé</p>
+          <h2 id="resume-title">Résumé &amp; summary.</h2>
+          <p id="resume-summary">Add a short professional summary and a résumé file.</p>
+        </div>
+        <div class="resume-actions">
+          <p id="resume-status" role="status">Résumé file not added yet.</p>
+          <div class="actions" id="resume-links" hidden>
+            <a class="button primary" id="resume-download" download>Download Résumé <svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg></a>
+            <a class="button secondary" id="resume-preview" target="_blank" rel="noopener" hidden>Preview PDF <svg class="icon" aria-hidden="true"><use href="#i-link"></use></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="shell contact-layout">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let’s build something together.</h2>
+          <p id="contact-intro">Get in touch about projects, collaborations, or opportunities.</p>
+          <div class="contact-links" id="contact-links"></div>
+        </div>
+        <form class="contact-form" id="contact-form" aria-describedby="form-note">
+          <div class="form-row">
+            <div><label for="name">Full name</label><input id="name" name="name" required autocomplete="name" maxlength="120"></div>
+            <div><label for="email">Email address</label><input id="email" name="email" required type="email" autocomplete="email" maxlength="254"></div>
+          </div>
+          <div><label for="subject">Subject</label><input id="subject" name="subject" required maxlength="160"></div>
+          <div><label for="message">Message</label><textarea id="message" name="message" required rows="5" maxlength="3000"></textarea></div>
+          <p id="form-note">Message delivery is unavailable until a contact service is configured.</p>
+          <button type="submit" class="button primary" disabled>Send Message <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          <p id="form-status" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-layout">
+      <div>
+        <a class="brand" href="#home"><span class="brand-mark" data-monogram aria-hidden="true">DG</span><span data-brand>Diana Gula</span></a>
+        <p>&copy; <span id="copyright-year"></span> <span id="copyright-name">Diana Gula</span></p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#ai-reports">AI Reports</a><a href="#certificates">Certificates</a><a href="#resume">Résumé</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-actions">
+        <div class="socials" id="footer-socials" hidden></div>
+        <a href="#home" class="back-top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up"></use></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="certificate-dialog" aria-labelledby="preview-title">
+    <div class="certificate-viewer" id="certificate-viewer">
+      <div class="dialog-heading">
+        <div>
+          <h2 id="preview-title">Certificate preview</h2>
+          <p class="meta" id="certificate-preview-issuer"></p>
+        </div>
+        <button class="icon-button" id="close-preview" type="button" aria-label="Close certificate preview" autofocus>
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+      <div class="certificate-stage" id="certificate-stage" aria-label="Certificate image" tabindex="0" hidden>
+        <img id="preview-image" alt="">
+      </div>
+      <p id="preview-error" role="status" hidden></p>
+      <div class="certificate-tools">
+        <div class="certificate-zoom" id="certificate-zoom" role="group" aria-label="Preview zoom" hidden>
+          <button class="icon-button" id="certificate-zoom-out" type="button" aria-label="Zoom out">−</button>
+          <output id="certificate-zoom-value" aria-label="Zoom level">100%</output>
+          <button class="icon-button" id="certificate-zoom-in" type="button" aria-label="Zoom in">+</button>
+        </div>
+        <div class="actions">
+          <button class="button secondary" id="certificate-fullscreen" type="button" aria-pressed="false" hidden>Fullscreen <svg class="icon" aria-hidden="true"><use href="#i-expand"></use></svg></button>
+          <a class="button secondary" id="certificate-open-pdf" target="_blank" rel="noopener" hidden>Open PDF <svg class="icon" aria-hidden="true"><use href="#i-link"></use></svg></a>
+          <a class="button primary" id="certificate-download" download hidden>Download Certificate <svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg></a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="report-dialog" aria-labelledby="report-preview-title">
+    <div class="dialog-heading">
+      <h2 id="report-preview-title">Report preview</h2>
+      <button class="icon-button" id="close-report-preview" type="button" aria-label="Close report preview" autofocus>
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="report-preview" id="report-preview"></div>
+    <p id="report-preview-error" role="status" hidden>This file could not be previewed.</p>
+  </dialog>
+</body>
+</html>
